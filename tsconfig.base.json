@@ -14,7 +14,53 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@demo/attendee": [
+        "libs/conference-connect/domain/attendee/src/index.ts"
+      ],
+      "@demo/conference": [
+        "libs/conference-connect/domain/conference/src/index.ts"
+      ],
+      "@demo/data-access-attendee": [
+        "libs/conference-connect/data-access-attendee/src/index.ts"
+      ],
+      "@demo/data-access-conference": [
+        "libs/conference-connect/data-access-conference/src/index.ts"
+      ],
+      "@demo/data-access-matching": [
+        "libs/conference-connect/data-access-matching/src/index.ts"
+      ],
+      "@demo/feature-chat": [
+        "libs/conference-connect/feature-chat/src/index.ts"
+      ],
+      "@demo/feature-matches": [
+        "libs/conference-connect/feature-matches/src/index.ts"
+      ],
+      "@demo/feature-profile": [
+        "libs/conference-connect/feature-profile/src/index.ts"
+      ],
+      "@demo/feature-shell": [
+        "libs/conference-connect/feature-shell/src/index.ts"
+      ],
+      "@demo/feature-swipe": [
+        "libs/conference-connect/feature-swipe/src/index.ts"
+      ],
+      "@demo/matching": [
+        "libs/conference-connect/domain/matching/src/index.ts"
+      ],
+      "@demo/messaging": [
+        "libs/conference-connect/domain/messaging/src/index.ts"
+      ],
+      "@demo/ui-cards": ["libs/conference-connect/ui-cards/src/index.ts"],
+      "@demo/ui-common": ["libs/conference-connect/ui-common/src/index.ts"],
+      "@demo/ui-layout": ["libs/conference-connect/ui-layout/src/index.ts"],
+      "@demo/util-animations": [
+        "libs/conference-connect/util-animations/src/index.ts"
+      ],
+      "@demo/util-mock-data": [
+        "libs/conference-connect/util-mock-data/src/index.ts"
+      ]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }

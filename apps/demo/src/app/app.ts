@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { NxWelcome } from './nx-welcome';
+import { ShellComponent } from '@demo/feature-shell';
 
 @Component({
-  imports: [NxWelcome, RouterModule],
+  imports: [ShellComponent, RouterModule],
   selector: 'app-root',
-  templateUrl: './app.html',
-  styleUrl: './app.css',
+  template: '<cc-shell></cc-shell>',
+  styles: [':host { display: block; width: 100%; height: 100vh; }']
 })
 export class App {
-  protected title = 'demo';
+  protected title = 'ConferenceConnect';
 }
