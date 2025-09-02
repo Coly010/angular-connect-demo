@@ -25,6 +25,17 @@
       ]
     }
   },
+  "plugins": [
+    {
+      "plugin": "@nx/rspack/plugin",
+      "options": {
+        "buildTargetName": "rspack:build",
+        "serveTargetName": "rspack:serve",
+        "serveStaticTargetName": "rspack:serve-static",
+        "previewTargetName": "rspack:preview"
+      }
+    }
+  ],
   "generators": {
     "@nx/angular:application": {
       "e2eTestRunner": "none",
